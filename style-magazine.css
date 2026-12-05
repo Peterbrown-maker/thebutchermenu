@@ -1,0 +1,1015 @@
+/* ============================================================
+   THE BUTCHER - MONATE CORNER | MAGAZINE EDITION
+   Professional High-End Publication Stylesheet
+   ============================================================ */
+
+:root {
+    --primary: #E8954F;
+    --dark: #1a1a1a;
+    --light: #ffffff;
+    --text: #2c2c2c;
+    --gray-light: #f5f5f5;
+    --gray-mid: #e8e8e8;
+    --accent: #d4d4d4;
+    --gold: #d4af37;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Lora', 'Georgia', serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+.container-wide {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* ============ MAGAZINE COVER ============ */
+.magazine-cover {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.cover-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.cover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.5) contrast(1.1);
+}
+
+.cover-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+
+.cover-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: var(--light);
+    animation: fadeInUp 1s ease-out;
+}
+
+.masthead-line {
+    width: 100px;
+    height: 2px;
+    background: var(--primary);
+    margin: 0 auto 20px;
+    animation: expandWidth 0.8s ease-out;
+}
+
+.masthead-text {
+    font-size: 0.9rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 30px;
+    animation: fadeIn 1s ease-out 0.2s both;
+}
+
+.cover-logo-section {
+    margin-bottom: 40px;
+    animation: slideDown 0.8s ease-out;
+}
+
+.cover-logo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 4px solid var(--primary);
+    object-fit: cover;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.cover-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 5.5rem;
+    font-weight: 900;
+    letter-spacing: 6px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.8);
+    animation: fadeInUp 1s ease-out 0.3s both;
+}
+
+.cover-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    color: var(--primary);
+    animation: fadeInUp 1s ease-out 0.4s both;
+}
+
+.cover-tagline {
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+    opacity: 0.95;
+    animation: fadeInUp 1s ease-out 0.5s both;
+}
+
+.cover-cta {
+    animation: fadeInUp 1s ease-out 0.6s both;
+}
+
+.cta-badge {
+    display: inline-block;
+    background: rgba(232, 149, 79, 0.2);
+    border: 2px solid var(--primary);
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--primary);
+    animation: bounce 2s infinite;
+    cursor: pointer;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes expandWidth {
+    from { width: 0; }
+    to { width: 100px; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(10px); }
+}
+
+/* ============ PUBLICATION INFO ============ */
+.publication-info {
+    background: var(--dark);
+    color: var(--light);
+    padding: 50px 40px;
+    border-top: 4px solid var(--primary);
+    border-bottom: 1px solid rgba(232, 149, 79, 0.3);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 60px;
+    text-align: center;
+}
+
+.info-block h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.info-block p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.divider {
+    border-left: 1px solid rgba(232, 149, 79, 0.3);
+    border-right: 1px solid rgba(232, 149, 79, 0.3);
+}
+
+/* ============ TABLE OF CONTENTS ============ */
+.table-of-contents {
+    background: var(--gray-light);
+    padding: 80px 40px;
+}
+
+.toc-header {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.toc-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--dark);
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+.toc-divider {
+    width: 100px;
+    height: 3px;
+    background: var(--primary);
+    margin: 0 auto;
+}
+
+.toc-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+}
+
+.toc-item {
+    text-align: center;
+    padding: 30px;
+    background: var(--light);
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.toc-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(232, 149, 79, 0.2);
+}
+
+.toc-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: var(--primary);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.toc-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--dark);
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.toc-item p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* ============ FEATURED STORY ============ */
+.featured-story {
+    background: var(--light);
+    padding: 100px 40px;
+    border-bottom: 2px solid var(--gray-mid);
+}
+
+.feature-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.feature-image-side {
+    position: relative;
+}
+
+.feature-image {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    object-fit: cover;
+}
+
+.image-caption {
+    background: rgba(232, 149, 79, 0.1);
+    border-left: 4px solid var(--primary);
+    padding: 20px;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.feature-header {
+    margin-bottom: 30px;
+}
+
+.feature-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.feature-content-side h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--dark);
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.feature-line {
+    width: 60px;
+    height: 3px;
+    background: var(--primary);
+    margin-top: 15px;
+}
+
+.feature-intro {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+.feature-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.highlight-box {
+    background: rgba(232, 149, 79, 0.08);
+    border-left: 4px solid var(--primary);
+    padding: 20px;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.highlight-box strong {
+    color: var(--primary);
+}
+
+.feature-closing {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #555;
+    font-style: italic;
+}
+
+/* ============ MAGAZINE CONTENT ============ */
+.magazine-content {
+    background: var(--light);
+}
+
+.menu-section {
+    padding: 80px 40px;
+    border-bottom: 2px solid var(--gray-mid);
+}
+
+.section-header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 40px;
+    align-items: flex-start;
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 3px double var(--accent);
+}
+
+.section-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: var(--primary);
+}
+
+.section-title-group h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--dark);
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.section-tagline {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    color: var(--primary);
+    letter-spacing: 1px;
+}
+
+.section-intro {
+    background: rgba(232, 149, 79, 0.08);
+    padding: 30px;
+    border-left: 4px solid var(--primary);
+    margin-bottom: 50px;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #555;
+    border-radius: 2px;
+}
+
+/* ============ MENU CARDS GRID ============ */
+.menu-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.menu-card {
+    background: var(--light);
+    border: 2px solid var(--gray-mid);
+    padding: 30px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.menu-card:hover {
+    border-color: var(--primary);
+    box-shadow: 0 10px 30px rgba(232, 149, 79, 0.15);
+    transform: translateY(-5px);
+}
+
+.menu-card.featured-card {
+    background: rgba(232, 149, 79, 0.08);
+    border-left: 4px solid var(--primary);
+}
+
+.card-badge {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--light);
+    padding: 6px 12px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.card-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--dark);
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.card-description {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.card-price {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.3rem;
+    color: var(--primary);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* ============ STEAKS FEATURED SECTION ============ */
+.steaks-featured {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 50px;
+    align-items: center;
+}
+
+.steak-image-box {
+    position: relative;
+}
+
+.steak-featured-image {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.steak-info-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.steak-info-box p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.steak-features {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.feature-tick {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* ============ COMBOS GRID ============ */
+.combos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.combo-card {
+    background: var(--light);
+    border: 2px solid var(--gray-mid);
+    padding: 30px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.combo-card:hover {
+    border-color: var(--primary);
+    box-shadow: 0 10px 30px rgba(232, 149, 79, 0.15);
+    transform: translateY(-5px);
+}
+
+.combo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--gray-mid);
+}
+
+.combo-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--dark);
+}
+
+.combo-price {
+    font-size: 1.3rem;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.combo-items {
+    list-style: none;
+}
+
+.combo-items li {
+    padding: 8px 0;
+    color: #666;
+    font-size: 0.95rem;
+    padding-left: 20px;
+    position: relative;
+}
+
+.combo-items li:before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+}
+
+/* ============ SHARING CARDS ============ */
+.sharing-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.sharing-card {
+    background: var(--light);
+    border: 2px solid var(--gray-mid);
+    padding: 35px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    position: relative;
+    text-align: center;
+}
+
+.sharing-card:hover {
+    border-color: var(--primary);
+    box-shadow: 0 10px 30px rgba(232, 149, 79, 0.15);
+    transform: translateY(-5px);
+}
+
+.sharing-card.featured-sharing {
+    background: rgba(232, 149, 79, 0.08);
+    border-left: 4px solid var(--primary);
+}
+
+.sharing-badge {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--light);
+    padding: 6px 12px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.sharing-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.sharing-desc {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.sharing-price {
+    font-size: 2rem;
+    color: var(--primary);
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.sharing-capacity {
+    display: inline-block;
+    background: rgba(232, 149, 79, 0.1);
+    color: var(--primary);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* ============ BEVERAGES SECTION ============ */
+.beverages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.beverage-category h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    text-transform: uppercase;
+    color: var(--primary);
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.beverage-items {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.beverage-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--gray-mid);
+}
+
+.beverage-name {
+    color: var(--text);
+    font-size: 0.95rem;
+}
+
+.beverage-price {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* ============ SECTION DIVIDER ============ */
+.section-divider {
+    text-align: center;
+    padding: 40px 0;
+    background: var(--light);
+}
+
+.divider-ornament {
+    font-size: 1.5rem;
+    color: var(--primary);
+    letter-spacing: 20px;
+}
+
+/* ============ BACK MATTER ============ */
+.back-matter {
+    background: linear-gradient(135deg, var(--dark), #2a2a2a);
+    color: var(--light);
+    padding: 100px 40px;
+    text-align: center;
+    border-top: 4px solid var(--primary);
+}
+
+.back-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.back-logo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid var(--primary);
+    object-fit: cover;
+    box-shadow: 0 15px 40px rgba(232, 149, 79, 0.3);
+}
+
+.back-matter h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: var(--primary);
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.back-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.info-row {
+    padding: 20px;
+    border: 1px solid rgba(232, 149, 79, 0.3);
+    border-radius: 4px;
+}
+
+.info-row strong {
+    color: var(--primary);
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.back-closing {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #ddd;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.back-closing strong {
+    color: var(--primary);
+}
+
+.publication-footer {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.85rem;
+    color: #999;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* ============ RESPONSIVE DESIGN ============ */
+@media (max-width: 1024px) {
+    .toc-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu-cards-grid,
+    .combos-grid,
+    .sharing-cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-wrapper,
+    .steaks-featured {
+        grid-template-columns: 1fr;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .divider {
+        border-left: none;
+        border-right: none;
+        border-top: 1px solid rgba(232, 149, 79, 0.3);
+        border-bottom: 1px solid rgba(232, 149, 79, 0.3);
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .back-info {
+        grid-template-columns: 1fr;
+    }
+
+    .cover-title {
+        font-size: 3.5rem;
+    }
+
+    .section-number {
+        font-size: 2.5rem;
+    }
+
+    .section-title-group h2 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .container-wide {
+        padding: 0 20px;
+    }
+
+    .magazine-cover {
+        height: 60vh;
+    }
+
+    .cover-title {
+        font-size: 2.5rem;
+        letter-spacing: 3px;
+    }
+
+    .cover-subtitle {
+        font-size: 1.3rem;
+    }
+
+    .cover-logo {
+        width: 120px;
+        height: 120px;
+    }
+
+    .menu-section {
+        padding: 50px 20px;
+    }
+
+    .section-header {
+        grid-template-columns: auto;
+        gap: 20px;
+    }
+
+    .toc-header h2 {
+        font-size: 2rem;
+    }
+
+    .toc-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .featured-story {
+        padding: 50px 20px;
+    }
+
+    .publication-info {
+        padding: 40px 20px;
+    }
+
+    .info-grid {
+        gap: 20px;
+    }
+
+    .menu-card,
+    .combo-card,
+    .sharing-card {
+        padding: 20px;
+    }
+
+    .card-name {
+        font-size: 1.3rem;
+    }
+
+    .section-number {
+        font-size: 2rem;
+    }
+
+    .table-of-contents {
+        padding: 50px 20px;
+    }
+
+    .back-matter {
+        padding: 50px 20px;
+    }
+
+    .beverages-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cover-title {
+        font-size: 2rem;
+    }
+
+    .cover-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .masthead-text {
+        font-size: 0.75rem;
+    }
+
+    .menu-section {
+        padding: 40px 15px;
+    }
+
+    .menu-cards-grid {
+        gap: 15px;
+    }
+
+    .card-name {
+        font-size: 1.1rem;
+    }
+
+    .section-number {
+        font-size: 1.8rem;
+    }
+
+    .section-title-group h2 {
+        font-size: 1.5rem;
+    }
+
+    .toc-grid {
+        gap: 15px;
+    }
+
+    .toc-item {
+        padding: 15px;
+    }
+
+    .toc-number {
+        font-size: 2rem;
+    }
+
+    .toc-title {
+        font-size: 0.9rem;
+    }
+
+    .featured-story {
+        padding: 30px 15px;
+    }
+
+    .menu-card:hover {
+        transform: translateY(-2px);
+    }
+
+    .back-info {
+        gap: 15px;
+    }
+
+    .info-row {
+        padding: 15px;
+        font-size: 0.9rem;
+    }
+}

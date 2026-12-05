@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Butcher - Monate Corner | Fine Dining Magazine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lora:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style-magazine.css">
+</head>
+<body>
+
+<!-- ============ MAGAZINE COVER ============ -->
+<header class="magazine-cover">
+    <div class="cover-background">
+        <img src="104657.jpg" alt="Butcher Premium Cuts" class="cover-image">
+        <div class="cover-overlay"></div>
+    </div>
+    
+    <div class="cover-content">
+        <div class="cover-masthead">
+            <div class="masthead-line"></div>
+            <p class="masthead-text">FINE DINING EDITION</p>
+            <div class="masthead-line"></div>
+        </div>
+        
+        <div class="cover-logo-section">
+            <img src="logo.jpg" alt="The Butcher" class="cover-logo">
+        </div>
+        
+        <h1 class="cover-title">THE BUTCHER</h1>
+        <p class="cover-subtitle">Monate Corner</p>
+        
+        <div class="cover-tagline">
+            Premium Quality • Exquisite Flavors • Timeless Traditions
+        </div>
+        
+        <div class="cover-cta">
+            <span class="cta-badge">📍 Soshanguve</span>
+        </div>
+    </div>
+    
+    <div class="scroll-indicator">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+    </div>
+</header>
+
+<!-- ============ PUBLICATION INFO ============ -->
+<section class="publication-info">
+    <div class="container-wide">
+        <div class="info-grid">
+            <div class="info-block">
+                <h3>LOCATION</h3>
+                <p>342 Block FF<br>Soshanguve</p>
+            </div>
+            <div class="info-block divider">
+                <h3>HOURS</h3>
+                <p>Open Daily<br>11:00 AM - 10:00 PM</p>
+            </div>
+            <div class="info-block">
+                <h3>EXCELLENCE</h3>
+                <p>Premium Meats<br>Fresh Ingredients</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ TABLE OF CONTENTS ============ -->
+<section class="table-of-contents">
+    <div class="container-wide">
+        <div class="toc-header">
+            <h2>IN THIS EDITION</h2>
+            <div class="toc-divider"></div>
+        </div>
+        
+        <div class="toc-grid">
+            <div class="toc-item" data-section="burgers">
+                <div class="toc-number">1</div>
+                <div class="toc-title">ARTISAN BURGERS</div>
+                <p>Hand-crafted excellence</p>
+            </div>
+            <div class="toc-item" data-section="steaks">
+                <div class="toc-number">2</div>
+                <div class="toc-title">PREMIUM STEAKS</div>
+                <p>Flame-grilled perfection</p>
+            </div>
+            <div class="toc-item" data-section="ribs">
+                <div class="toc-number">3</div>
+                <div class="toc-title">SUCCULENT RIBS</div>
+                <p>Slow-cooked tenderness</p>
+            </div>
+            <div class="toc-item" data-section="combos">
+                <div class="toc-number">4</div>
+                <div class="toc-title">CURATED COMBOS</div>
+                <p>Perfect pairings</p>
+            </div>
+            <div class="toc-item" data-section="sharing">
+                <div class="toc-number">5</div>
+                <div class="toc-title">SHARING FEASTS</div>
+                <p>For the bold appetite</p>
+            </div>
+            <div class="toc-item" data-section="drinks">
+                <div class="toc-number">6</div>
+                <div class="toc-title">BEVERAGES</div>
+                <p>Refined refreshment</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FEATURED STORY ============ -->
+<section class="featured-story">
+    <div class="container-wide">
+        <div class="feature-wrapper">
+            <div class="feature-image-side">
+                <img src="104651.jpg" alt="Featured Dish" class="feature-image">
+                <div class="image-caption">
+                    <strong>THE ART OF GRILLING</strong><br>
+                    Perfectly seared, premium quality meats
+                </div>
+            </div>
+            
+            <div class="feature-content-side">
+                <div class="feature-header">
+                    <div class="feature-label">FEATURED ARTICLE</div>
+                    <h2>Crafting Excellence</h2>
+                    <div class="feature-line"></div>
+                </div>
+                
+                <p class="feature-intro">
+                    Welcome to <strong>The Butcher</strong>, where tradition meets innovation. Each cut is selected with meticulous care, grilled to perfection, and served with pride.
+                </p>
+                
+                <div class="feature-highlights">
+                    <div class="highlight-box">
+                        <strong>Premium Selection</strong><br>
+                        Hand-picked cuts from the finest suppliers
+                    </div>
+                    <div class="highlight-box">
+                        <strong>Expert Preparation</strong><br>
+                        Seasoned to perfection by our master chefs
+                    </div>
+                    <div class="highlight-box">
+                        <strong>Flame-Grilled</strong><br>
+                        Cooked to your exact specifications
+                    </div>
+                </div>
+                
+                <p class="feature-closing">
+                    Every dish tells a story of dedication, quality, and passion for the perfect meal.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CONTENT SECTIONS ============ -->
+<main class="magazine-content">
+    <div class="container-wide">
+        
+        <!-- SECTION 1: BURGERS -->
+        <section class="menu-section" id="burgers" data-section="burgers">
+            <div class="section-header">
+                <div class="section-number">01</div>
+                <div class="section-title-group">
+                    <h2>ARTISAN BURGERS</h2>
+                    <p class="section-tagline">Hand-Crafted Masterpieces</p>
+                </div>
+            </div>
+            
+            <div class="section-intro">
+                <p>Our burgers are more than just food—they're an experience. Each patty is hand-ground from premium cuts, seasoned with precision, and grilled over an open flame to create the perfect crust and juicy interior.</p>
+            </div>
+            
+            <div class="menu-cards-grid">
+                <article class="menu-card featured-card">
+                    <div class="card-badge">SIGNATURE</div>
+                    <h3 class="card-name">The Butcher's Pride</h3>
+                    <p class="card-description">Double patty, aged cheddar, caramelized onions, special sauce, crispy bacon</p>
+                    <div class="card-price">R150.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">Classic Cheeseburger</h3>
+                    <p class="card-description">Prime beef, melted cheese, fresh lettuce, tomato, onion, pickles</p>
+                    <div class="card-price">R95.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">Smoky Bacon Deluxe</h3>
+                    <p class="card-description">Beef patty, crispy bacon, smoky BBQ sauce, cheddar, grilled onions</p>
+                    <div class="card-price">R125.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">Mushroom Truffle</h3>
+                    <p class="card-description">Prime beef, sautéed mushrooms, truffle oil, Swiss cheese, arugula</p>
+                    <div class="card-price">R130.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">The Spicy One</h3>
+                    <p class="card-description">Hot peppers, jalapeños, pepper jack cheese, spicy mayo, fresh cilantro</p>
+                    <div class="card-price">R110.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">Gourmet Veggie</h3>
+                    <p class="card-description">Plant-based patty, fresh greens, heirloom tomato, special vegan sauce</p>
+                    <div class="card-price">R105.00</div>
+                </article>
+            </div>
+        </section>
+        
+        <!-- DIVIDER -->
+        <div class="section-divider">
+            <div class="divider-ornament">✦</div>
+        </div>
+        
+        <!-- SECTION 2: STEAKS -->
+        <section class="menu-section" id="steaks" data-section="steaks">
+            <div class="section-header">
+                <div class="section-number">02</div>
+                <div class="section-title-group">
+                    <h2>PREMIUM STEAKS</h2>
+                    <p class="section-tagline">The Crown Jewels of Our Menu</p>
+                </div>
+            </div>
+            
+            <div class="section-intro">
+                <p>Our steaks are sourced from the finest cattle, aged to perfection, and grilled by our master chefs. Each cut is a celebration of flavor, tenderness, and excellence.</p>
+            </div>
+            
+            <div class="steaks-featured">
+                <div class="steak-image-box">
+                    <img src="104653.jpg" alt="Premium Steak" class="steak-featured-image">
+                </div>
+                <div class="steak-info-box">
+                    <h3>The Heritage Collection</h3>
+                    <p>Our selection includes the finest cuts: Ribeye, Filet Mignon, New York Strip, and Porterhouse—each aged 28 days and grilled to perfection.</p>
+                    <div class="steak-features">
+                        <div class="feature-tick">✓ Dry-Aged 28 Days</div>
+                        <div class="feature-tick">✓ Grass-Fed Beef</div>
+                        <div class="feature-tick">✓ Master Chef Seasoning</div>
+                        <div class="feature-tick">✓ Perfect Sear</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-cards-grid">
+                <article class="menu-card featured-card">
+                    <div class="card-badge">PREMIUM</div>
+                    <h3 class="card-name">Filet Mignon</h3>
+                    <p class="card-description">300g dry-aged, butter-tender, perfectly seared</p>
+                    <div class="card-price">R280.00</div>
+                </article>
+                
+                <article class="menu-card featured-card">
+                    <div class="card-badge">PREMIUM</div>
+                    <h3 class="card-name">Ribeye</h3>
+                    <p class="card-description">350g, marbled perfection, rich and juicy</p>
+                    <div class="card-price">R260.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">New York Strip</h3>
+                    <p class="card-description">300g, lean with beautiful marbling, bold flavor</p>
+                    <div class="card-price">R240.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">Porterhouse</h3>
+                    <p class="card-description">400g, filet and strip combined, ultimate indulgence</p>
+                    <div class="card-price">R320.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">Sirloin</h3>
+                    <p class="card-description">250g, classic favorite, excellent value</p>
+                    <div class="card-price">R195.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">Tomahawk Steak</h3>
+                    <p class="card-description">600g+ spectacular bone-in experience</p>
+                    <div class="card-price">R450.00</div>
+                </article>
+            </div>
+        </section>
+        
+        <!-- DIVIDER -->
+        <div class="section-divider">
+            <div class="divider-ornament">✦</div>
+        </div>
+        
+        <!-- SECTION 3: RIBS -->
+        <section class="menu-section" id="ribs" data-section="ribs">
+            <div class="section-header">
+                <div class="section-number">03</div>
+                <div class="section-title-group">
+                    <h2>SUCCULENT RIBS</h2>
+                    <p class="section-tagline">Slow-Cooked to Perfection</p>
+                </div>
+            </div>
+            
+            <div class="section-intro">
+                <p>Our ribs are slow-cooked until they fall from the bone, finished with our signature sauces, and grilled to caramelize the flavors.</p>
+            </div>
+            
+            <div class="menu-cards-grid">
+                <article class="menu-card featured-card">
+                    <div class="card-badge">SIGNATURE</div>
+                    <h3 class="card-name">Baby Back Ribs</h3>
+                    <p class="card-description">Tender, juicy, coated in smoky BBQ glaze</p>
+                    <div class="card-price">R210.00</div>
+                </article>
+                
+                <article class="menu-card featured-card">
+                    <div class="card-badge">SIGNATURE</div>
+                    <h3 class="card-name">Beef Short Ribs</h3>
+                    <p class="card-description">Massive, meaty, fall-off-the-bone tender</p>
+                    <div class="card-price">R240.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">Spicy Devil Ribs</h3>
+                    <p class="card-description">Hot sauce glaze, jalapeños, smoky finish</p>
+                    <div class="card-price">R220.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">Honey BBQ Ribs</h3>
+                    <p class="card-description">Sweet honey glaze, tender and caramelized</p>
+                    <div class="card-price">R210.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">Competition Ribs</h3>
+                    <p class="card-description">Award-winning recipe, perfectly balanced flavors</p>
+                    <div class="card-price">R230.00</div>
+                </article>
+                
+                <article class="menu-card">
+                    <h3 class="card-name">Ribs Combo</h3>
+                    <p class="card-description">Baby back + beef short ribs, two styles</p>
+                    <div class="card-price">R380.00</div>
+                </article>
+            </div>
+        </section>
+        
+        <!-- DIVIDER -->
+        <div class="section-divider">
+            <div class="divider-ornament">✦</div>
+        </div>
+        
+        <!-- SECTION 4: COMBOS -->
+        <section class="menu-section" id="combos" data-section="combos">
+            <div class="section-header">
+                <div class="section-number">04</div>
+                <div class="section-title-group">
+                    <h2>CURATED COMBINATIONS</h2>
+                    <p class="section-tagline">Perfect Pairings for Every Palate</p>
+                </div>
+            </div>
+            
+            <div class="section-intro">
+                <p>Thoughtfully paired selections that showcase the best of our grill. Each combo brings together complementary flavors for a complete dining experience.</p>
+            </div>
+            
+            <div class="combos-grid">
+                <article class="combo-card">
+                    <div class="combo-header">
+                        <h3>The Executive</h3>
+                        <div class="combo-price">R185.00</div>
+                    </div>
+                    <ul class="combo-items">
+                        <li>Grilled Steak</li>
+                        <li>Creamed Spinach</li>
+                        <li>Fresh Salad</li>
+                    </ul>
+                </article>
+                
+                <article class="combo-card">
+                    <div class="combo-header">
+                        <h3>The Carnivore</h3>
+                        <div class="combo-price">R220.00</div>
+                    </div>
+                    <ul class="combo-items">
+                        <li>Grilled Steak</li>
+                        <li>Beef Ribs</li>
+                        <li>Loaded Fries</li>
+                    </ul>
+                </article>
+                
+                <article class="combo-card">
+                    <div class="combo-header">
+                        <h3>The Gourmet</h3>
+                        <div class="combo-price">R195.00</div>
+                    </div>
+                    <ul class="combo-items">
+                        <li>Premium Burger</li>
+                        <li>Truffle Fries</li>
+                        <li>Premium Sauce</li>
+                    </ul>
+                </article>
+                
+                <article class="combo-card">
+                    <div class="combo-header">
+                        <h3>The Indulgence</h3>
+                        <div class="combo-price">R250.00</div>
+                    </div>
+                    <ul class="combo-items">
+                        <li>Filet Mignon</li>
+                        <li>Lobster Tail</li>
+                        <li>Asparagus</li>
+                    </ul>
+                </article>
+                
+                <article class="combo-card">
+                    <div class="combo-header">
+                        <h3>The BBQ Feast</h3>
+                        <div class="combo-price">R240.00</div>
+                    </div>
+                    <ul class="combo-items">
+                        <li>Baby Back Ribs</li>
+                        <li>Pulled Pork</li>
+                        <li>Cornbread</li>
+                    </ul>
+                </article>
+                
+                <article class="combo-card">
+                    <div class="combo-header">
+                        <h3>The Signature</h3>
+                        <div class="combo-price">R210.00</div>
+                    </div>
+                    <ul class="combo-items">
+                        <li>The Butcher's Pride</li>
+                        <li>Special Fries</li>
+                        <li>Drink</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+        
+        <!-- DIVIDER -->
+        <div class="section-divider">
+            <div class="divider-ornament">✦</div>
+        </div>
+        
+        <!-- SECTION 5: SHARING FEASTS -->
+        <section class="menu-section" id="sharing" data-section="sharing">
+            <div class="section-header">
+                <div class="section-number">05</div>
+                <div class="section-title-group">
+                    <h2>SHARING FEASTS</h2>
+                    <p class="section-tagline">For Those Who Dare to Indulge</p>
+                </div>
+            </div>
+            
+            <div class="section-intro">
+                <p>Our most audacious creations, designed for sharing and celebration. These feasts bring people together around incredible grilled meats and unforgettable flavors.</p>
+            </div>
+            
+            <div class="sharing-cards-grid">
+                <article class="sharing-card featured-sharing">
+                    <div class="sharing-badge">POPULAR</div>
+                    <h3>The Butcher's Table</h3>
+                    <p class="sharing-desc">Steak, ribs, chicken, and grilled vegetables</p>
+                    <div class="sharing-price">R550.00</div>
+                    <span class="sharing-capacity">Serves 2-3</span>
+                </article>
+                
+                <article class="sharing-card featured-sharing">
+                    <div class="sharing-badge">POPULAR</div>
+                    <h3>The Grand BBQ</h3>
+                    <p class="sharing-desc">Ribs, brisket, pulled pork, grilled corn</p>
+                    <div class="sharing-price">R600.00</div>
+                    <span class="sharing-capacity">Serves 3-4</span>
+                </article>
+                
+                <article class="sharing-card">
+                    <h3>The Royal Feast</h3>
+                    <p class="sharing-desc">Premium steaks, lobster, grilled seafood</p>
+                    <div class="sharing-price">R750.00</div>
+                    <span class="sharing-capacity">Serves 3-4</span>
+                </article>
+                
+                <article class="sharing-card">
+                    <h3>The Ultimate Stack</h3>
+                    <p class="sharing-desc">Everything: steaks, ribs, chicken, pork, seafood</p>
+                    <div class="sharing-price">R950.00</div>
+                    <span class="sharing-capacity">Serves 4-5</span>
+                </article>
+            </div>
+        </section>
+        
+        <!-- DIVIDER -->
+        <div class="section-divider">
+            <div class="divider-ornament">✦</div>
+        </div>
+        
+        <!-- SECTION 6: BEVERAGES -->
+        <section class="menu-section" id="drinks" data-section="drinks">
+            <div class="section-header">
+                <div class="section-number">06</div>
+                <div class="section-title-group">
+                    <h2>BEVERAGES</h2>
+                    <p class="section-tagline">The Perfect Complement</p>
+                </div>
+            </div>
+            
+            <div class="section-intro">
+                <p>Carefully selected beverages that pair beautifully with our grilled specialties. From craft beers to fine wines and refreshing non-alcoholic options.</p>
+            </div>
+            
+            <div class="beverages-grid">
+                <div class="beverage-category">
+                    <h4>CRAFT BEERS</h4>
+                    <div class="beverage-items">
+                        <div class="beverage-item">
+                            <span class="beverage-name">Premium Lager</span>
+                            <span class="beverage-price">R45.00</span>
+                        </div>
+                        <div class="beverage-item">
+                            <span class="beverage-name">Craft Stout</span>
+                            <span class="beverage-price">R55.00</span>
+                        </div>
+                        <div class="beverage-item">
+                            <span class="beverage-name">IPA Selection</span>
+                            <span class="beverage-price">R60.00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="beverage-category">
+                    <h4>WINES</h4>
+                    <div class="beverage-items">
+                        <div class="beverage-item">
+                            <span class="beverage-name">Red Blend</span>
+                            <span class="beverage-price">R180.00</span>
+                        </div>
+                        <div class="beverage-item">
+                            <span class="beverage-name">Cabernet Sauvignon</span>
+                            <span class="beverage-price">R220.00</span>
+                        </div>
+                        <div class="beverage-item">
+                            <span class="beverage-name">White Burgundy</span>
+                            <span class="beverage-price">R200.00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="beverage-category">
+                    <h4>NON-ALCOHOLIC</h4>
+                    <div class="beverage-items">
+                        <div class="beverage-item">
+                            <span class="beverage-name">Craft Sodas</span>
+                            <span class="beverage-price">R25.00</span>
+                        </div>
+                        <div class="beverage-item">
+                            <span class="beverage-name">Fresh Juices</span>
+                            <span class="beverage-price">R35.00</span>
+                        </div>
+                        <div class="beverage-item">
+                            <span class="beverage-name">Water Selection</span>
+                            <span class="beverage-price">R15.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </div>
+</main>
+
+<!-- ============ BACK MATTER ============ -->
+<section class="back-matter">
+    <div class="container-wide">
+        <div class="back-content">
+            <img src="logo.jpg" alt="The Butcher Logo" class="back-logo">
+            
+            <h2>THANK YOU FOR YOUR VISIT</h2>
+            
+            <div class="back-info">
+                <div class="info-row">
+                    <strong>THE BUTCHER</strong><br>
+                    Monate Corner
+                </div>
+                <div class="info-row">
+                    <strong>LOCATION</strong><br>
+                    342 Block FF, Soshanguve
+                </div>
+                <div class="info-row">
+                    <strong>HOURS</strong><br>
+                    Daily: 11:00 AM - 10:00 PM
+                </div>
+            </div>
+            
+            <p class="back-closing">
+                Where premium quality meets timeless tradition.<br>
+                <strong>Visit us. Taste the difference. Savor excellence.</strong>
+            </p>
+            
+            <div class="publication-footer">
+                <p>Fine Dining Magazine • Est. 2024</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
